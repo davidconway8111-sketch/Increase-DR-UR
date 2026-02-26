@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR & UR Booster | White Hat SEO</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #00f5a0, #00d9f5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            color: #e0e0e0;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 25px;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 12px;
+            width: 30%;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #00f5a0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 50px;
+            background: linear-gradient(90deg, #00f5a0, #00d9f5);
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Increase DR & UR with White Hat SEO</h1>
+        <p>
+            Boost your website’s Ahrefs Domain Rating and URL Rating with high-authority,
+            safe, and premium white-hat backlinks designed for long-term SEO growth.
+        </p>
+
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-number" id="dr">0</div>
+                <div>DR Growth</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" id="ur">0</div>
+                <div>UR Boost</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" id="traffic">0</div>
+                <div>Authority</div>
+            </div>
+        </div>
+
+        <a class="btn"
+            href="https://www.fiverr.com/optirankguru/increase-domain-rating-dr-ur-with-white-hat-seo-backlinks"
+            target="_blank">
+            View My Fiverr Service
+        </a>
+
+        <footer>
+            Professional SEO | High DR Backlinks | Safe & Guaranteed Growth
+        </footer>
+    </div>
+
+    <script>
+        function animateValue(id, start, end, duration) {
+            let obj = document.getElementById(id);
+            let range = end - start;
+            let current = start;
+            let increment = end > start ? 1 : -1;
+            let stepTime = Math.abs(Math.floor(duration / range));
+            let timer = setInterval(function () {
+                current += increment;
+                obj.textContent = current + "+";
+                if (current == end) {
+                    clearInterval(timer);
+                }
+            }, stepTime);
+        }
+
+        animateValue("dr", 0, 70, 2000);
+        animateValue("ur", 0, 65, 2000);
+        animateValue("traffic", 0, 100, 2000);
+    </script>
+
+</body>
+
+</html>
